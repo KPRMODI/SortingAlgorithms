@@ -50,16 +50,16 @@ public class Exercise23_01 {
     // ---------------------------------------------------------------
 
     public static <E extends Comparable<E>> void insertionSort(E[] list){
-        for (int i = 1; i < list.length; i++) {      // line A
-            E currentElement = list[i];             // line B
-            int k = i - 1;                            // line C
+        for (int i = 1; i < list.length; i++) {      
+            E currentElement = list[i];             
+            int k = i - 1;                            
 
-            while (k >= 0 && list[k].compareTo(currentElement) > 0) {  // line D
-                list[k + 1] = list[k];                    // line E
-                k--;                                      // line F
+            while (k >= 0 && list[k].compareTo(currentElement) > 0) {  
+                list[k + 1] = list[k];                    
+                k--;                                      
             }
 
-        list[k + 1] = currentElement;             // line G
+        list[k + 1] = currentElement;             
     }
 }
 
